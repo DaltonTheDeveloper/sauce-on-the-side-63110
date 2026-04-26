@@ -1,0 +1,32 @@
+{
+  "name": "Sauce On The Side",
+  "tagline": "Sauce On The Side, your STL spot for flavor",
+  "about": "Welcome to Sauce On The Side, where we're all about bringing you the boldest, tastiest sauces and dishes right here in Saint Louis. We believe good food brings people together, and we pour our hearts into every plate. Whether you're grabbing a quick lunch or settling in for dinner, expect a friendly atmosphere and flavors that\u2019ll keep you coming back. We're proud to be a part of this amazing city and love serving our neighbors.",
+  "services": [
+    {
+      "name": "Signature Sauces",
+      "description": "Explore our unique, house-made sauces designed to elevate any dish, from classic favorites to adventurous creations."
+    },
+    {
+      "name": "Gourmet Sandwiches",
+      "description": "Crafted with fresh, quality ingredients and piled high with your choice of our incredible signature sauces."
+    },
+    {
+      "name": "Customizable Bowls",
+      "description": "Build your perfect meal with a base, protein, veggies, and your favorite sauce for a personalized taste."
+    }
+  ],
+  "phone": "",
+  "address": "4261 Manchester Avenue, Saint Louis, MO, 63110",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63110",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#2beaf3",
+    "accent": "#993860"
+  },
+  "recommended_domain": "sauceside.us",
+  "template": "bold"
+}
